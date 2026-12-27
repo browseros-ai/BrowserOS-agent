@@ -49,7 +49,7 @@
     "@tanstack/react-query-persist-client": "^5.90.21",
     "@types/cytoscape": "^3.31.0",
     "@types/dompurify": "^3.2.0",
-    "@webext-core/messaging": "^2.3.0",
+    "@webext-core/messaging": "^4.0.2",
     "@wxt-dev/storage": "^1.2.8",
     "@xyflow/react": "^12.9.3",
     "ai": "^6.0.94",
